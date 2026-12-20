@@ -51,7 +51,7 @@ Duo device model by [Pikkme Studio](https://sketchfab.com/3d-models/iphone-duo-3
 brew install --cask cinemore/tap/cineplayer
 ```
 
-Starting with v2.0.0, the macOS builds on [GitHub Releases](https://github.com/cinemore/CinePlayer/releases) are signed with Developer ID and notarized by Apple. The same universal app for Apple Silicon and Intel Macs is distributed through Homebrew.
+Starting with v2.0.0, the macOS builds on [GitHub Releases](https://github.com/cinemore/CinePlayer-Apple/releases) are signed with Developer ID and notarized by Apple. The same universal app for Apple Silicon and Intel Macs is distributed through Homebrew.
 
 ### App Store
 
@@ -64,11 +64,11 @@ build, use the App Store link above.
 
 - **CinePlayerSDK**: The core playback engine of this project.  
   It is a proprietary commercial component distributed in binary form only.
-- **Frameworks**: Prebuilt SDK and third-party framework binaries are distributed as [Frameworks.zip in the v2.0.0 release](https://github.com/cinemore/CinePlayer/releases/download/v2.0.0/Frameworks.zip). Download the matching bundle and checksum, verify the download, and extract it into the repository root:
+- **Frameworks**: Prebuilt SDK and third-party framework binaries are distributed as [Frameworks.zip in the v2.0.0 release](https://github.com/cinemore/CinePlayer-Apple/releases/download/v2.0.0/Frameworks.zip). Download the matching bundle and checksum, verify the download, and extract it into the repository root:
 
 ```bash
-curl --fail --location -O https://github.com/cinemore/CinePlayer/releases/download/v2.0.0/Frameworks.zip
-curl --fail --location -O https://github.com/cinemore/CinePlayer/releases/download/v2.0.0/Frameworks.zip.sha256
+curl --fail --location -O https://github.com/cinemore/CinePlayer-Apple/releases/download/v2.0.0/Frameworks.zip
+curl --fail --location -O https://github.com/cinemore/CinePlayer-Apple/releases/download/v2.0.0/Frameworks.zip.sha256
 shasum -a 256 -c Frameworks.zip.sha256
 unzip Frameworks.zip
 bun scripts/verify-frameworks.ts

@@ -51,7 +51,7 @@ Duo 机模由 [Pikkme Studio](https://sketchfab.com/3d-models/iphone-duo-3d-mode
 brew install --cask cinemore/tap/cineplayer
 ```
 
-从 v2.0.0 起，[GitHub Releases](https://github.com/cinemore/CinePlayer/releases) 中的 macOS 构建均使用 Developer ID 签名并通过 Apple 公证。Homebrew 分发同一个同时支持 Apple Silicon 和 Intel Mac 的通用应用包。
+从 v2.0.0 起，[GitHub Releases](https://github.com/cinemore/CinePlayer-Apple/releases) 中的 macOS 构建均使用 Developer ID 签名并通过 Apple 公证。Homebrew 分发同一个同时支持 Apple Silicon 和 Intel Mac 的通用应用包。
 
 ### App Store
 
@@ -62,11 +62,11 @@ iPhone、iPad、Apple TV、Apple Vision Pro，以及 App Store macOS 版本，�
 ### 核心播放内核 (Closed Source)
 
 * **CinePlayerSDK:** 本项目的核心播放引擎。它是一个闭源的商业组件，仅以二进制形式提供。
-* **Frameworks:** 预编译 SDK 与第三方 framework 二进制以 [v2.0.0 Release 中的 Frameworks.zip](https://github.com/cinemore/CinePlayer/releases/download/v2.0.0/Frameworks.zip) 分发。下载配套 bundle 和校验文件，校验后解压到仓库根目录：
+* **Frameworks:** 预编译 SDK 与第三方 framework 二进制以 [v2.0.0 Release 中的 Frameworks.zip](https://github.com/cinemore/CinePlayer-Apple/releases/download/v2.0.0/Frameworks.zip) 分发。下载配套 bundle 和校验文件，校验后解压到仓库根目录：
 
 ```bash
-curl --fail --location -O https://github.com/cinemore/CinePlayer/releases/download/v2.0.0/Frameworks.zip
-curl --fail --location -O https://github.com/cinemore/CinePlayer/releases/download/v2.0.0/Frameworks.zip.sha256
+curl --fail --location -O https://github.com/cinemore/CinePlayer-Apple/releases/download/v2.0.0/Frameworks.zip
+curl --fail --location -O https://github.com/cinemore/CinePlayer-Apple/releases/download/v2.0.0/Frameworks.zip.sha256
 shasum -a 256 -c Frameworks.zip.sha256
 unzip Frameworks.zip
 bun scripts/verify-frameworks.ts
